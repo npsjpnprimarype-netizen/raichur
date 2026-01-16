@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Raichur – The Land Between Two Rivers</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f4f4f4;
+            line-height: 1.6;
+        }
+        header {
+            background-color: #2c3e50;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        section {
+            padding: 20px;
+            max-width: 1000px;
+            margin: auto;
+            background: white;
+            margin-bottom: 20px;
+        }
+        h2 {
+            color: #2c3e50;
+        }
+        img {
+            width: 100%;
+            max-height: 400px;
+            object-fit: cover;
+            margin-top: 10px;
+            border-radius: 8px;
+        }
+        footer {
+            background-color: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 10px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Raichur</h1>
+    <p>The Historic City Between Krishna and Tungabhadra Rivers</p>
+</header>
+
+<section>
+    <h2>About Raichur</h2>
+    <p>
+        Raichur is a historic city located in the northeastern part of Karnataka.
+        Known as the "Doab" region, it lies between the Krishna and Tungabhadra rivers.
+        Raichur has a rich history influenced by the Vijayanagara Empire, Bahmani Sultanate,
+        and the Nizams of Hyderabad.
+    </p>
+    <img src="https://images.unsplash.com/photo-1604998103924-89e012e52699" alt="Raichur City">
+</section>
+
+<section>
+    <h2>Raichur Fort</h2>
+    <p>
+        Raichur Fort is one of the most famous landmarks of the city.
+        Built during the Kakatiya period, the fort is known for its massive walls,
+        beautiful gateways, and historical significance.
+    </p>
+    <img src="https://images.unsplash.com/photo-1583301286816-f4f05e1e8b25" alt="Raichur Fort">
+</section>
+
+<section>
+    <h2>Culture and Lifestyle</h2>
+    <p>
+        Raichur reflects a blend of Kannada, Telugu, and Urdu cultures.
+        The city is known for its festivals, traditional food, and warm hospitality.
+        Agriculture plays an important role in the local economy.
+    </p>
+    <img src="https://images.unsplash.com/photo-1524492412937-b28074a5d7da" alt="Karnataka Culture">
+</section>
+
+<section>
+    <h2>Education and Development</h2>
+    <p>
+        Raichur is home to important institutions like Raichur University and
+        the Raichur Thermal Power Station, contributing to education and energy
+        production in Karnataka.
+    </p>
+    <img src="https://images.unsplash.com/photo-1588072432836-e10032774350" alt="Education in Karnataka">
+</section>
+
+<footer>
+    <p>© 2026 Raichur Tourism | Simple HTML Website</p>
+</footer>
+
+</body>
+</html>
+
